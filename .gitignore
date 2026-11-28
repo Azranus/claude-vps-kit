@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.log
+.env
+*.pem
+*.key
+我的服务器-*-订阅和账号.md
+my-server-*-subscriptions-and-accounts-*.md

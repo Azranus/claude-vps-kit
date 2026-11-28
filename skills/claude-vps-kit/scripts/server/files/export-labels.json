@@ -1,0 +1,34 @@
+{
+  "zh": {
+    "title": "{alias} 服务器登录信息",
+    "warn": "这份文件包含全部密码和订阅地址，只保存在你自己的电脑上，不要发群、截图或上传。",
+    "item": "项目", "value": "内容", "ssh": "SSH 登录", "ip": "服务器 IP", "tz": "时区",
+    "subs": "代理订阅", "use": "用途", "url": "订阅地址", "mobile": "Shadowrocket（iPhone）",
+    "nodes": "节点：`{reality}`（主力，TCP 443）、`{tls}`（备用，TCP 2443）。",
+    "panel": "3x-ui 面板", "addr": "地址", "user": "用户名", "pass": "密码"
+  },
+  "en": {
+    "title": "{alias} server login details",
+    "warn": "This file contains every password and subscription URL. Keep it only on your own computer. Do not share, screenshot or upload it.",
+    "item": "Item", "value": "Value", "ssh": "SSH login", "ip": "Server IP", "tz": "Time zone",
+    "subs": "Proxy subscriptions", "use": "For", "url": "Subscription URL", "mobile": "Shadowrocket (iPhone)",
+    "nodes": "Nodes: `{reality}` (main, TCP 443) and `{tls}` (backup, TCP 2443).",
+    "panel": "3x-ui panel", "addr": "URL", "user": "Username", "pass": "Password"
+  },
+  "ko": {
+    "title": "{alias} 서버 로그인 정보",
+    "warn": "이 파일에는 모든 비밀번호와 구독 주소가 들어 있습니다. 본인 컴퓨터에만 보관하고, 공유·캡처·업로드하지 마세요.",
+    "item": "항목", "value": "내용", "ssh": "SSH 로그인", "ip": "서버 IP", "tz": "시간대",
+    "subs": "프록시 구독", "use": "용도", "url": "구독 주소", "mobile": "Shadowrocket (iPhone)",
+    "nodes": "노드: `{reality}`(주 노드, TCP 443), `{tls}`(예비 노드, TCP 2443).",
+    "panel": "3x-ui 패널", "addr": "주소", "user": "사용자 이름", "pass": "비밀번호"
+  },
+  "ja": {
+    "title": "{alias} サーバーのログイン情報",
+    "warn": "このファイルにはすべてのパスワードと購読 URL が含まれています。自分のパソコンにだけ保存し、共有・スクリーンショット・アップロードはしないでください。",
+    "item": "項目", "value": "内容", "ssh": "SSH ログイン", "ip": "サーバー IP", "tz": "タイムゾーン",
+    "subs": "プロキシ購読", "use": "用途", "url": "購読 URL", "mobile": "Shadowrocket（iPhone）",
+    "nodes": "ノード：`{reality}`（メイン、TCP 443）、`{tls}`（予備、TCP 2443）。",
+    "panel": "3x-ui パネル", "addr": "URL", "user": "ユーザー名", "pass": "パスワード"
+  }
+}
