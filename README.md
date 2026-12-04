@@ -6,7 +6,7 @@
 
 > 完整网页版选型与实测文档：
 > - [Claude Code 代理与防封网络指南](https://justmysockss3.net/claude-code-proxy-guide)（共享节点 vs 独享 VPS 选型、TUN 防泄露、12 项自检清单）
-> - [搬瓦工套餐 2026 全系价格表与机房选购](https://justmysockss3.net/bandwagonhost-plans) · [搬瓦工优惠码 2026 实测与省钱买法](https://justmysockss3.net/bandwagonhost-coupon) · [BandwagonHost Coupon 2026 (EN)](https://justmysockss3.net/bandwagonhost-coupon-en)
+> - [搬瓦工套餐 2026 全系价格表与机房选购](https://justmysockss3.net/bandwagonhost-plans) · [搬瓦工实时库存监控](https://justmysockss3.net/bandwagonhost-stock) · [搬瓦工 CN2 GIA 机房解析](https://justmysockss3.net/bandwagonhost-cn2-gia) · [搬瓦工换 IP 指南](https://justmysockss3.net/bandwagonhost-change-ip) · [搬瓦工优惠码实测](https://justmysockss3.net/bandwagonhost-coupon) · [BandwagonHost Coupon 2026 (EN)](https://justmysockss3.net/bandwagonhost-coupon-en)
 
 ---
 
